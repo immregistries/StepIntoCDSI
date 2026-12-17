@@ -1,0 +1,50 @@
+{
+  "uid" : "2013-0702",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "POL",
+  "title" : "dose 2 to 3 Pediarix, interval 28-4 days",
+  "patientSex" : "F",
+  "birthDate" : "2026-07-21",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2026-09-21",
+    "cvx" : "110",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "89",
+      "vaccineName" : "polio, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-11-21",
+    "cvx" : "110",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "89",
+      "vaccineName" : "polio, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-12-15",
+    "cvx" : "110",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "89",
+      "vaccineName" : "polio, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "89",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2030-07-21",
+    "recommendedDate" : "2030-07-21"
+  } ]
+}

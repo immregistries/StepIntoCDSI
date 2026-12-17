@@ -46,12 +46,12 @@ public class SupportingDataManagerTest {
 
     String resolved = SupportingDataManager.resolveDefaultSupportingDataSet(servletContext);
 
-    assertEquals("supporting-data-4.65-508", resolved);
+    assertEquals("supporting-data-4.66-508", resolved);
 
     SupportingDataManager.SupportingDataDescriptor descriptor = SupportingDataManager
         .findSupportingDataDescriptor(servletContext, resolved);
     assertTrue("Default must be the standard CDC knowledge base, not an alternative schedule",
         SupportingDataManager.DEFAULT_KNOWLEDGE_BASE_ID.equals(descriptor.knowledgeBaseId));
-    assertEquals("4.65", descriptor.version);
+    assertEquals("4.66", descriptor.version);
   }
 }

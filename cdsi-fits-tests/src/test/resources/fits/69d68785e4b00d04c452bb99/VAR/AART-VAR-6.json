@@ -5,10 +5,10 @@
   "groupName" : "VAR",
   "title" : "Adult with two doses of Varicella",
   "patientSex" : "F",
-  "birthDate" : "2006-10-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2006-11-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2026-10-02",
+    "date" : "2026-11-17",
     "cvx" : "21",
     "mvx" : "",
     "doseCondition" : null,
@@ -19,7 +19,7 @@
       "reason" : null
     } ]
   }, {
-    "date" : "2026-11-02",
+    "date" : "2026-12-17",
     "cvx" : "21",
     "mvx" : "",
     "doseCondition" : null,

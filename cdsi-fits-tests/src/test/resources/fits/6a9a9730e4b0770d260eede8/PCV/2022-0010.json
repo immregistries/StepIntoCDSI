@@ -1,0 +1,39 @@
+{
+  "uid" : "2022-0010",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "PCV",
+  "title" : "Adult Patient 66 years has received PCV13 and PCV20",
+  "patientSex" : "M",
+  "birthDate" : "1960-12-17",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2025-12-17",
+    "cvx" : "133",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "133",
+      "vaccineName" : "Pneumococcal conjugate PCV 13",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-12-17",
+    "cvx" : "216",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "216",
+      "vaccineName" : "Pneumococcal conjugate PCV20, polysaccharide CRM197 conjugate, adjuvant, PF",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "109",
+    "serieStatus" : "COMPLETE",
+    "earliestDate" : null,
+    "recommendedDate" : null
+  } ]
+}

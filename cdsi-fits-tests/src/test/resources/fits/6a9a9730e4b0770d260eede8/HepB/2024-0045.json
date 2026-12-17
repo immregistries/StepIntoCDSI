@@ -1,0 +1,28 @@
+{
+  "uid" : "2024-0045",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "HepB",
+  "title" : "Patient is an adult who has been administered the first dose of a HepB (CVX 104) vaccine",
+  "patientSex" : "F",
+  "birthDate" : "1992-12-10",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2026-12-10",
+    "cvx" : "104",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "45",
+      "vaccineName" : "Hep B, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "45",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2027-01-07",
+    "recommendedDate" : "2027-01-07"
+  } ]
+}

@@ -1,0 +1,50 @@
+{
+  "uid" : "2024-0077",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "MEN B",
+  "title" : "Patient is 17 years of age and has been administered three doses of the Meningococcal vaccine (Bexsero)",
+  "patientSex" : "F",
+  "birthDate" : "2009-12-13",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2026-06-13",
+    "cvx" : "163",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "164",
+      "vaccineName" : "meningococcal B, unspecified",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-08-08",
+    "cvx" : "163",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "164",
+      "vaccineName" : "meningococcal B, unspecified",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-12-13",
+    "cvx" : "163",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "164",
+      "vaccineName" : "meningococcal B, unspecified",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "164",
+    "serieStatus" : "COMPLETE",
+    "earliestDate" : null,
+    "recommendedDate" : null
+  } ]
+}

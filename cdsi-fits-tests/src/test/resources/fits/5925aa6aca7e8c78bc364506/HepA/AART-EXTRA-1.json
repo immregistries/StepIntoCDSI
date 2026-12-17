@@ -5,13 +5,13 @@
   "groupName" : "HepA",
   "title" : "2 years 6 months old - no doses administered",
   "patientSex" : "F",
-  "birthDate" : "2024-05-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2024-06-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ ],
   "expectedForecasts" : [ {
     "vaccineCvx" : "85",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2025-05-02",
-    "recommendedDate" : "2025-05-02"
+    "earliestDate" : "2025-06-17",
+    "recommendedDate" : "2025-06-17"
   } ]
 }

@@ -5,10 +5,10 @@
   "groupName" : "DTAP",
   "title" : "Dose 3 at 6 months",
   "patientSex" : "F",
-  "birthDate" : "2026-05-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2026-06-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2026-07-02",
+    "date" : "2026-08-17",
     "cvx" : "107",
     "mvx" : "",
     "doseCondition" : null,
@@ -19,7 +19,7 @@
       "reason" : null
     } ]
   }, {
-    "date" : "2026-09-02",
+    "date" : "2026-10-17",
     "cvx" : "107",
     "mvx" : "",
     "doseCondition" : null,
@@ -30,7 +30,7 @@
       "reason" : null
     } ]
   }, {
-    "date" : "2026-11-02",
+    "date" : "2026-12-17",
     "cvx" : "107",
     "mvx" : "",
     "doseCondition" : null,
@@ -44,7 +44,7 @@
   "expectedForecasts" : [ {
     "vaccineCvx" : "107",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2027-08-02",
-    "recommendedDate" : "2027-08-02"
+    "earliestDate" : "2027-09-17",
+    "recommendedDate" : "2027-09-17"
   } ]
 }

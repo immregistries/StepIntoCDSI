@@ -1,0 +1,50 @@
+{
+  "uid" : "2013-0322",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "HIB",
+  "title" : "#3 at 11 months",
+  "patientSex" : "F",
+  "birthDate" : "2026-01-17",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2026-03-17",
+    "cvx" : "48",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "17",
+      "vaccineName" : "Hib, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-05-17",
+    "cvx" : "49",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "17",
+      "vaccineName" : "Hib, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-12-17",
+    "cvx" : "48",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "17",
+      "vaccineName" : "Hib, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "17",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2027-02-11",
+    "recommendedDate" : "2027-02-11"
+  } ]
+}

@@ -1,0 +1,50 @@
+{
+  "uid" : "2025-0120",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "COVID-19",
+  "title" : "Patient is 13 years of age and has been administered two doses of a 25-26 Covid-19 vaccine and one dose of the Novavax 2026-2027 vaccine",
+  "patientSex" : "F",
+  "birthDate" : "2013-02-27",
+  "evalDate" : "2026-09-24",
+  "vaccinations" : [ {
+    "date" : "2026-03-17",
+    "cvx" : "313",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "213",
+      "vaccineName" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-05-12",
+    "cvx" : "312",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "213",
+      "vaccineName" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-09-24",
+    "cvx" : "313",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "213",
+      "vaccineName" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "213",
+    "serieStatus" : "COMPLETE",
+    "earliestDate" : null,
+    "recommendedDate" : null
+  } ]
+}

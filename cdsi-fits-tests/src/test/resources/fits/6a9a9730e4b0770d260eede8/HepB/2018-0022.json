@@ -1,0 +1,28 @@
+{
+  "uid" : "2018-0022",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "HepB",
+  "title" : "Hep B: Patient is 18 years - 5 days with first dose of Hep B (Hepislav) vaccine",
+  "patientSex" : "F",
+  "birthDate" : "2008-12-22",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2026-12-17",
+    "cvx" : "189",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "45",
+      "vaccineName" : "Hep B, unspecified formulation",
+      "status" : "NOT_VALID",
+      "reason" : "J"
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "45",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2026-12-17",
+    "recommendedDate" : "2026-12-17"
+  } ]
+}

@@ -1,0 +1,61 @@
+{
+  "uid" : "2013-0604",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "PCV",
+  "title" : "Dose # 3 invalid (age) in midst of others.   Four valid doses not required in this scenario.",
+  "patientSex" : "F",
+  "birthDate" : "2025-12-05",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2026-01-15",
+    "cvx" : "216",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "152",
+      "vaccineName" : "Pneumococcal Conjugate, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-02-11",
+    "cvx" : "216",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "152",
+      "vaccineName" : "Pneumococcal Conjugate, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-02-22",
+    "cvx" : "216",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "152",
+      "vaccineName" : "Pneumococcal Conjugate, unspecified formulation",
+      "status" : "NOT_VALID",
+      "reason" : "C"
+    } ]
+  }, {
+    "date" : "2026-12-17",
+    "cvx" : "216",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "152",
+      "vaccineName" : "Pneumococcal Conjugate, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "152",
+    "serieStatus" : "COMPLETE",
+    "earliestDate" : null,
+    "recommendedDate" : null
+  } ]
+}

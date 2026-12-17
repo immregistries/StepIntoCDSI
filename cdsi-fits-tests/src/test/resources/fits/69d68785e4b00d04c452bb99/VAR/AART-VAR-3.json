@@ -5,10 +5,10 @@
   "groupName" : "VAR",
   "title" : "Dose 2 at 4 years",
   "patientSex" : "F",
-  "birthDate" : "2022-11-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2022-12-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2023-11-02",
+    "date" : "2023-12-17",
     "cvx" : "21",
     "mvx" : "",
     "doseCondition" : null,
@@ -19,7 +19,7 @@
       "reason" : null
     } ]
   }, {
-    "date" : "2026-11-02",
+    "date" : "2026-12-17",
     "cvx" : "21",
     "mvx" : "",
     "doseCondition" : null,

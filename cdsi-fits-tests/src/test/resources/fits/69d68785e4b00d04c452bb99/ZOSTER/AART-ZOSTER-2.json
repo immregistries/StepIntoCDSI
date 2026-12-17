@@ -5,10 +5,10 @@
   "groupName" : "ZOSTER",
   "title" : "Dose 1 at 50 years",
   "patientSex" : "F",
-  "birthDate" : "1976-11-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "1976-12-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2026-11-02",
+    "date" : "2026-12-17",
     "cvx" : "187",
     "mvx" : "",
     "doseCondition" : null,
@@ -22,7 +22,7 @@
   "expectedForecasts" : [ {
     "vaccineCvx" : "188",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2026-11-30",
-    "recommendedDate" : "2026-12-28"
+    "earliestDate" : "2027-01-14",
+    "recommendedDate" : "2027-02-11"
   } ]
 }

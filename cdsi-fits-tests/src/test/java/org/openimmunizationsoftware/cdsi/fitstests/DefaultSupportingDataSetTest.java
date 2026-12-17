@@ -68,13 +68,14 @@ class DefaultSupportingDataSetTest {
   }
 
   @Test
-  void currentlyBundledSetsIncludeBoth464And465() {
+  void currentlyBundledSetsIncludeAllThreeCdcReleases() {
     // Documents the exact scenario this fix was written for: two published
-    // CDC releases bundled at once. If this ever fails because 4.64 has
+    // CDC releases bundled at once (now three). If this ever fails because 4.64 has
     // been removed, that's fine - update this test, not resolve()'s logic.
     List<String> bundled = DataModelLoader.listBundledSupportingDataZipNames();
     assertTrue(bundled.contains("supporting-data-4.64-508.zip"), bundled.toString());
     assertTrue(bundled.contains("supporting-data-4.65-508.zip"), bundled.toString());
-    assertEquals("supporting-data-4.65-508.zip", DefaultSupportingDataSet.resolve());
+    assertTrue(bundled.contains("supporting-data-4.66-508.zip"), bundled.toString());
+    assertEquals("supporting-data-4.66-508.zip", DefaultSupportingDataSet.resolve());
   }
 }

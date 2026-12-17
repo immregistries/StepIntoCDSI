@@ -5,13 +5,13 @@
   "groupName" : "HIB",
   "title" : "No doses",
   "patientSex" : "F",
-  "birthDate" : "2026-11-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2026-12-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ ],
   "expectedForecasts" : [ {
     "vaccineCvx" : "17",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2026-12-14",
-    "recommendedDate" : "2027-01-02"
+    "earliestDate" : "2027-01-28",
+    "recommendedDate" : "2027-02-17"
   } ]
 }

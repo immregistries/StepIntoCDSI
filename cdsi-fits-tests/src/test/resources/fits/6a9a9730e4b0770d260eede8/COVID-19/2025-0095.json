@@ -1,0 +1,50 @@
+{
+  "uid" : "2025-0095",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "COVID-19",
+  "title" : "Patient is 7 years of age and was administered three doses of Moderna Covid-19 vaccine in previous seasons",
+  "patientSex" : "M",
+  "birthDate" : "2019-02-22",
+  "evalDate" : "2026-10-06",
+  "vaccinations" : [ {
+    "date" : "2022-09-16",
+    "cvx" : "221",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "213",
+      "vaccineName" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2022-10-16",
+    "cvx" : "229",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "213",
+      "vaccineName" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2023-09-18",
+    "cvx" : "312",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "213",
+      "vaccineName" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "213",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2026-09-23",
+    "recommendedDate" : "2026-09-23"
+  } ]
+}

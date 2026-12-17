@@ -1,0 +1,61 @@
+{
+  "uid" : "2013-0667",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "POL",
+  "title" : "Kinrix at 12 months old.  ",
+  "patientSex" : "F",
+  "birthDate" : "2025-11-22",
+  "evalDate" : "2026-12-17",
+  "vaccinations" : [ {
+    "date" : "2026-01-24",
+    "cvx" : "10",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "89",
+      "vaccineName" : "polio, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-03-26",
+    "cvx" : "10",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "89",
+      "vaccineName" : "polio, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-05-15",
+    "cvx" : "10",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "89",
+      "vaccineName" : "polio, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  }, {
+    "date" : "2026-12-17",
+    "cvx" : "130",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "89",
+      "vaccineName" : "polio, unspecified formulation",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "89",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2029-11-22",
+    "recommendedDate" : "2029-11-22"
+  } ]
+}

@@ -2,7 +2,7 @@
 
 Versioned, checksummed copies of CDSi Supporting Data releases - the XML/XSD/spreadsheet bundle `cdsi-engine` actually loads at runtime - kept separate from `logic-spec/` since the two resources change on different schedules and don't have a one-to-one version relationship.
 
-Status: **Phases 13-15** are complete for releases 4.64 and 4.65: both are registered (source preserved and checksummed under `versions/<release-id>/source/`), normalized (`normalized/`, `documentation/` - see "Normalizing a release" below), and compared (`diffs/4.64-to-4.65.{json,md}` - see "Comparing two releases" below). Phase 16 (reference sets binding a Logic Specification version + Supporting Data release + FITS fixture set together) is not built yet - see `StepIntoCDSi-Specification-Reference-Module-Plan.md` at the repository root.
+Status: **Phases 13-15** are complete for releases 4.64, 4.65 and 4.66: all three are registered (source preserved and checksummed under `versions/<release-id>/source/`), normalized (`normalized/`, `documentation/` - see "Normalizing a release" below), and compared (`diffs/4.64-to-4.65.{json,md}`, `diffs/4.65-to-4.66.{json,md}` - see "Comparing two releases" below). Phase 16 (reference sets binding a Logic Specification version + Supporting Data release + FITS fixture set together) is not built yet - see `StepIntoCDSi-Specification-Reference-Module-Plan.md` at the repository root.
 
 ## Normalizing a release
 

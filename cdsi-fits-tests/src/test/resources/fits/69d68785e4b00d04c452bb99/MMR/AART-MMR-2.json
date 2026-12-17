@@ -5,10 +5,10 @@
   "groupName" : "MMR",
   "title" : "Dose 1 at 12 months",
   "patientSex" : "F",
-  "birthDate" : "2025-11-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2025-12-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2026-11-02",
+    "date" : "2026-12-17",
     "cvx" : "03",
     "mvx" : "",
     "doseCondition" : null,
@@ -22,7 +22,7 @@
   "expectedForecasts" : [ {
     "vaccineCvx" : "03",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2026-12-02",
-    "recommendedDate" : "2029-11-02"
+    "earliestDate" : "2027-01-17",
+    "recommendedDate" : "2029-12-17"
   } ]
 }

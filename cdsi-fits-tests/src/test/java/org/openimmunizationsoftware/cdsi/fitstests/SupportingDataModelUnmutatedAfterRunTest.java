@@ -28,7 +28,7 @@ import org.openimmunizationsoftware.cdsi.core.domain.Schedule;
  */
 class SupportingDataModelUnmutatedAfterRunTest {
 
-  private static final String FIXTURE_TEST_PLAN_ID = "6a2034b8e4b0766bb234ded7";
+  private static final String FIXTURE_TEST_PLAN_ID = "6a9a9730e4b0770d260eede8";
 
   @Test
   void aSharedSupportingDataModelIsUnchangedAfterRunningABatchOfRealCases() throws Exception {

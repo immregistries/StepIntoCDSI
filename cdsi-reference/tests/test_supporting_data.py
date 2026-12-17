@@ -22,7 +22,7 @@ def _engine_supporting_data_dir():
 def test_only_real_cdsi_releases_are_candidates_never_the_demo_schedule():
     engine_dir = _engine_supporting_data_dir()
     candidates = {p.name for p in supporting_data.list_source_zip_candidates(engine_dir)}
-    assert candidates == {"supporting-data-4.64-508.zip", "supporting-data-4.65-508.zip"}
+    assert candidates == {"supporting-data-4.64-508.zip", "supporting-data-4.65-508.zip", "supporting-data-4.66-508.zip"}
     assert "USA-DEMO-HPV9-0.1.zip" not in candidates
 
 

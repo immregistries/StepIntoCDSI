@@ -5,10 +5,10 @@
   "groupName" : "HepA",
   "title" : "18 years - 1 dose at 18 years",
   "patientSex" : "F",
-  "birthDate" : "2008-11-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2008-12-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2019-10-30",
+    "date" : "2019-12-14",
     "cvx" : "85",
     "mvx" : "",
     "doseCondition" : null,
@@ -22,7 +22,7 @@
   "expectedForecasts" : [ {
     "vaccineCvx" : "85",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2020-04-30",
-    "recommendedDate" : "2020-04-30"
+    "earliestDate" : "2020-06-14",
+    "recommendedDate" : "2020-06-14"
   } ]
 }

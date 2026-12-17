@@ -5,10 +5,10 @@
   "groupName" : "ROTA",
   "title" : "Dose 2 at 4 months",
   "patientSex" : "F",
-  "birthDate" : "2026-07-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2026-08-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2026-09-02",
+    "date" : "2026-10-17",
     "cvx" : "122",
     "mvx" : "",
     "doseCondition" : null,
@@ -19,7 +19,7 @@
       "reason" : null
     } ]
   }, {
-    "date" : "2026-11-02",
+    "date" : "2026-12-17",
     "cvx" : "122",
     "mvx" : "",
     "doseCondition" : null,
@@ -33,7 +33,7 @@
   "expectedForecasts" : [ {
     "vaccineCvx" : "122",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2026-11-30",
-    "recommendedDate" : "2027-01-02"
+    "earliestDate" : "2027-01-14",
+    "recommendedDate" : "2027-02-17"
   } ]
 }

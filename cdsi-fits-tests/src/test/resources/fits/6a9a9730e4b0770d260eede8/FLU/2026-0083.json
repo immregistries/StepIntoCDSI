@@ -1,0 +1,28 @@
+{
+  "uid" : "2026-0083",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "FLU",
+  "title" : "Adult is 50 years - 5 days of age with an administered dose of the mFlusiva (CVX338) vaccine.",
+  "patientSex" : "M",
+  "birthDate" : "1976-09-02",
+  "evalDate" : "2026-09-08",
+  "vaccinations" : [ {
+    "date" : "2026-08-28",
+    "cvx" : "338",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "88",
+      "vaccineName" : "influenza, unspecified formulation",
+      "status" : "NOT_VALID",
+      "reason" : "C"
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "88",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2026-09-25",
+    "recommendedDate" : "2026-09-25"
+  } ]
+}

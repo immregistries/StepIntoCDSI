@@ -1,0 +1,28 @@
+{
+  "uid" : "2025-0104",
+  "testPlanId" : "6a9a9730e4b0770d260eede8",
+  "testPlanName" : "CDSi Test Cases: Age-Based Routine Childhood, Adolescent, and Adult Recommendations",
+  "groupName" : "COVID-19",
+  "title" : "Patient is 90 years of age and has been administered a dose of a Moderna 2025-2026 Covid-19 vaccine",
+  "patientSex" : "F",
+  "birthDate" : "1936-08-05",
+  "evalDate" : "2026-09-22",
+  "vaccinations" : [ {
+    "date" : "2025-09-02",
+    "cvx" : "312",
+    "mvx" : "",
+    "doseCondition" : null,
+    "expectedEvaluations" : [ {
+      "vaccineCvx" : "213",
+      "vaccineName" : "SARS-COV-2 (COVID-19) vaccine, UNSPECIFIED",
+      "status" : "VALID",
+      "reason" : null
+    } ]
+  } ],
+  "expectedForecasts" : [ {
+    "vaccineCvx" : "213",
+    "serieStatus" : "NOT_COMPLETE",
+    "earliestDate" : "2026-09-23",
+    "recommendedDate" : "2026-09-23"
+  } ]
+}

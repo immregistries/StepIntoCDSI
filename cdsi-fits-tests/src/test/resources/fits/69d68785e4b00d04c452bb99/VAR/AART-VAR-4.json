@@ -5,13 +5,13 @@
   "groupName" : "VAR",
   "title" : "Adult with no doses of Varicella",
   "patientSex" : "F",
-  "birthDate" : "2006-11-02",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2006-12-17",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ ],
   "expectedForecasts" : [ {
     "vaccineCvx" : "21",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2007-11-02",
-    "recommendedDate" : "2007-11-02"
+    "earliestDate" : "2007-12-17",
+    "recommendedDate" : "2007-12-17"
   } ]
 }

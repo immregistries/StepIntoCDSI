@@ -5,10 +5,10 @@
   "groupName" : "Discovery Confidence",
   "title" : "Peds - Invalid by age",
   "patientSex" : "F",
-  "birthDate" : "2026-09-28",
-  "evalDate" : "2026-11-02",
+  "birthDate" : "2026-11-12",
+  "evalDate" : "2026-12-17",
   "vaccinations" : [ {
-    "date" : "2026-11-02",
+    "date" : "2026-12-17",
     "cvx" : "10",
     "mvx" : "",
     "doseCondition" : null,
@@ -22,7 +22,7 @@
   "expectedForecasts" : [ {
     "vaccineCvx" : "89",
     "serieStatus" : "NOT_COMPLETE",
-    "earliestDate" : "2026-11-09",
-    "recommendedDate" : "2026-11-28"
+    "earliestDate" : "2026-12-24",
+    "recommendedDate" : "2027-01-12"
   } ]
 }
